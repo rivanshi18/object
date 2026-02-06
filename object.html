@@ -1,0 +1,48 @@
+<html>
+<head>
+<title> OBJECT </title>
+</head>
+<body>
+<h1> <center> OBJECT IN JAVASCRIPT </center> <h1>
+<script> 
+let student = {
+name : "rivanshi",
+age :  22,
+course : "CSA "
+};
+document.write(student.name +"<br>");
+document.write(student.age  +"<br>");
+document.write(student.course  +"<br>");
+</script>
+
+
+<br><br>
+<h1> <center> OBJECT INSIDE OBJECT</center> <h1>
+<script> 
+let user = {
+name : "rivanshi",
+greet: function() {
+return "hello";
+}
+};
+document.write(user.greet());
+</script>
+
+
+<br><br>
+<h1> <center> ADD, MODIFY,DELETE </center> </h1>
+<script>
+let student1= {
+name : "rivanshi",
+age : 22,
+trade : "COPA"
+};
+student1.age ="25"; //modify
+student1.city ="LUCKNOW"; //add
+delete student1.age; //delete
+document.write(student1.name +"<br>");
+document.write(student1.city+"<br>");
+document.write(student1.age);
+</script>
+</body>
+</html>
